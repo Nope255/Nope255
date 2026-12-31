@@ -3,7 +3,7 @@
   <img
     src="https://i.pinimg.com/originals/dd/2e/2e/dd2e2e46c87549f1de41f022d674bc20.gif"
     width="100%"
-    height="200"
+    height="220"
     alt="Animated banner"
   />
 </div>
