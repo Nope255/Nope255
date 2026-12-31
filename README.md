@@ -27,7 +27,9 @@
 
 <br/>
 
-<h2 align="center">T E C H &nbsp; S T A C K</h2>
+<p align="center">
+  <strong>T E C H &nbsp; S T A C K</strong>
+</p>
 
 <div align="center">
 
@@ -41,7 +43,9 @@
 
 <br/>
 
-<h2 align="center">G I T H U B &nbsp; S T A T S</h2>
+<p align="center">
+  <strong>G I T H U B &nbsp; S T A T S</strong>
+</p>
 
 <div align="center">
 
@@ -51,8 +55,4 @@
       alt="GitHub Streak Statistics"
     />
   </a>
-
-
-<img data-importer="snake" src="https://raw.githubusercontent.com/Nope255/Nope255/snake-output/snake.svg" alt="Snake animation" />
-
 </div>
