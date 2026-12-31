@@ -52,4 +52,7 @@
     />
   </a>
 
+
+<img data-importer="snake" src="https://raw.githubusercontent.com/Nope255/Nope255/snake-output/snake.svg" alt="Snake animation" />
+
 </div>
