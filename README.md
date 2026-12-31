@@ -51,8 +51,8 @@
 
   <a href="https://git.io/streak-stats">
     <img
-  src="https://streak-stats.demolab.com?user=Nope255&theme=dark&hide_border=true&background=303030&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=FFFFFF&dates=AAAAAA&card_width=500&card_height=200"
+  src="https://streak-stats.demolab.com?user=Nope255&theme=dark&hide_border=true&background=212121&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=FFFFFF&dates=AAAAAA&card_width=500&card_height=200"
   alt="GitHub Streak Statistics"
-    />
+/>
   </a>
 </div>
