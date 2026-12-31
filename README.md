@@ -33,11 +33,11 @@
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/C++-303030?style=for-the-badge&logo=c%2B%2B&logoColor=FFFFFF" alt="C++" height="40"/>
-<img src="https://img.shields.io/badge/C%23-303030?style=for-the-badge&logo=csharp&logoColor=FFFFFF" alt="C#" height="40"/>
-<img src="https://img.shields.io/badge/Node.js-303030?style=for-the-badge&logo=nodedotjs&logoColor=FFFFFF" alt="Node.js" height="40"/>
-<img src="https://img.shields.io/badge/JavaScript-303030?style=for-the-badge&logo=javascript&logoColor=FFFFFF" alt="JavaScript" height="40"/>
-<img src="https://img.shields.io/badge/Python-303030?style=for-the-badge&logo=python&logoColor=FFFFFF" alt="Python" height="40"/>
+   <img src="https://img.shields.io/badge/C++-000000?style=for-the-badge&logo=c%2B%2B&logoColor=FFFFFF" alt="C++" height="40"/>
+  <img src="https://img.shields.io/badge/C%23-000000?style=for-the-badge&logo=csharp&logoColor=FFFFFF" alt="C#" height="40"/>
+  <img src="https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=nodedotjs&logoColor=FFFFFF" alt="Node.js" height="40"/>
+  <img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=FFFFFF" alt="JavaScript" height="40"/>
+  <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=FFFFFF" alt="Python" height="40"/>
 
 </div>
 
@@ -51,8 +51,8 @@
 
   <a href="https://git.io/streak-stats">
     <img
-      src="https://streak-stats.demolab.com?user=Nope255&theme=graywhite&hide_border=true&date_format=j%2Fn%5B%2FY%5D&card_width=500&card_height=200"
-      alt="GitHub Streak Statistics"
+  src="https://streak-stats.demolab.com?user=Nope255&theme=dark&hide_border=true&background=303030&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=FFFFFF&dates=AAAAAA&card_width=500&card_height=200"
+  alt="GitHub Streak Statistics"
     />
   </a>
 </div>
